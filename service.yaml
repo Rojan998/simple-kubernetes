@@ -1,4 +1,3 @@
-# This is the service yaml configuration file.
 apiVersion: v1
 kind: Service
 metadata:
@@ -11,4 +10,3 @@ spec:
   - name: http
     port: 80
     targetPort: http
-# This is a new change
